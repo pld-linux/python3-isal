@@ -7,7 +7,7 @@ Summary:	Faster zlib and gzip compatible compression and decompression via ISA-L
 Summary(pl.UTF-8):	Szybsza kompresja i dekompresja zgodna ze zlib i gzip poprzez bibliotekę ISA-L
 Name:		python3-isal
 Version:	1.8.0
-Release:	1
+Release:	2
 License:	PSF v2
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/isal/
